@@ -8,6 +8,8 @@ y = dataframe['Valor Plano']
 
 # Método K-Fold
 
+# Quando o "K" é igual ao número de amostras, ele vira Leave One Out
+
 modelKfold = KFold(5, random_state=22, shuffle=True)
 
 i = 1
